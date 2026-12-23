@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/mohamed-almetwaly"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:almetwaly088@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="tel:+201553157374"><img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+  <a href="tel:+966536527617"><img src="https://img.shields.io/badge/Phone%20KSA-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
 <p align="center">
@@ -21,7 +22,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Management Information Systems Graduate, El Shorouk Academy (2022 – 2026) 
-- 💼 Frontend Developer with hands-on experience across 7 projects, including web and cross-platform mobile apps
+- 💼 Frontend Developer with hands-on experience across 9 projects, including web and cross-platform mobile apps
 - 🧩 Strong at converting UI/UX designs into clean, pixel-perfect code and integrating frontends with SQL Server
 - 🌍 Based in Egypt 
 
@@ -103,6 +104,20 @@
       A fully responsive fitness website built from scratch with HTML, CSS, and Bootstrap.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ Ikat Coffee</h3>
+      Online coffee ordering menu with categories for hot and iced coffee, specialty coffee, frappé, smoothies, milkshakes, fresh juice, bakery, and coffee beans. Includes live pricing in EGP and order type selection.<br/><br/>
+      <img src="https://img.shields.io/badge/Frontend-Web-informational?style=flat-square"/><br/><br/>
+      🔗 <a href="https://ikat.foodics.online/">Live Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 Mauwna (مؤونة الاقتصادية)</h3>
+      Quick shopping platform with economical prices in Riyadh, available as both a website and a mobile app.<br/><br/>
+      <img src="https://img.shields.io/badge/Web%20%26%20Mobile-informational?style=flat-square"/><br/><br/>
+      🔗 <a href="https://mauwna.ai.studio/">Live Demo</a>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -123,5 +138,6 @@
   <a href="https://mohamed-almetwaly.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/mohamed-almetwaly">LinkedIn</a> ·
   <a href="mailto:almetwaly088@gmail.com">Email</a> ·
-  <a href="tel:+201553157374">+20 155 315 7374</a>
+  <a href="tel:+201553157374">+20 155 315 7374</a> ·
+  <a href="tel:+966536527617">+966 53 652 7617</a>
 </p>
